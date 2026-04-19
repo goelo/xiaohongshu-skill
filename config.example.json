@@ -1,0 +1,23 @@
+{
+  "word_limit": 1000,
+  "emoji_frequency": 3,
+  "tag_count": 5,
+  "forbidden_words": ["赋能", "闭环", "痛点", "引领", "范式"],
+  "cta_hooks": {
+    "tutorial": "📌 关注我，每周一个实操教程，不废话只讲干货",
+    "tool_review": "🔍 想看更多工具测评？关注我，帮你踩坑避雷",
+    "opinion": "💡 我会持续拆解真正值得关注的事，关注不迷路",
+    "warning": "⚡ 更多避坑指南持续更新，点个关注别错过",
+    "default": "📲 觉得有用就关注吧，后续更新不迷路"
+  },
+  "emoji_map": {
+    "key_info": "💡",
+    "important": "🔥",
+    "surprise": "😱",
+    "money": "💰",
+    "correct": "✅",
+    "wrong": "❌",
+    "target": "🎯",
+    "discuss": "💬"
+  }
+}
